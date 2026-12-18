@@ -1,0 +1,323 @@
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.
+test_administrator_can_add_user (test_cpms.Cpmstests.test_administrator_can_add_user) ... ok
+test_archive_blocked_while_active_permit_exists (test_cpms.Cpmstests.test_archive_blocked_while_active_permit_exists) ... ok
+test_area_capacity_cannot_be_negative (test_cpms.Cpmstests.test_area_capacity_cannot_be_negative) ... ok
+test_availability_reports_capacity (test_cpms.Cpmstests.test_availability_reports_capacity) ... ok
+test_duplicate_plate_rejected (test_cpms.Cpmstests.test_duplicate_plate_rejected) ... ok
+test_exit_decrements_occupancy (test_cpms.Cpmstests.test_exit_decrements_occupancy) ... ok
+test_fine_cannot_be_paid_without_evidence (test_cpms.Cpmstests.test_fine_cannot_be_paid_without_evidence) ... ok
+test_fine_requires_violation_review (test_cpms.Cpmstests.test_fine_requires_violation_review) ... ok
+test_full_area_denies_entry (test_cpms.Cpmstests.test_full_area_denies_entry) ... ok
+test_gate_interface_failure_denies_and_logs (test_cpms.Cpmstests.test_gate_interface_failure_denies_and_logs) ... ok
+test_management_can_generate_report (test_cpms.Cpmstests.test_management_can_generate_report) ... ok
+test_non_admin_cannot_approve_permit (test_cpms.Cpmstests.test_non_admin_cannot_approve_permit) ... ok
+test_non_owner_cannot_archive_vehicle (test_cpms.Cpmstests.test_non_owner_cannot_archive_vehicle) ... ok
+test_non_staff_cannot_sponsor_visitor (test_cpms.Cpmstests.test_non_staff_cannot_sponsor_visitor) ... ok
+test_notification_is_queued (test_cpms.Cpmstests.test_notification_is_queued) ... ok
+test_notification_retry_uses_injected_sender (test_cpms.Cpmstests.test_notification_retry_uses_injected_sender) ... ok
+test_one_pending_or_active_application_per_account (test_cpms.Cpmstests.test_one_pending_or_active_application_per_account) ... ok
+test_owner_can_view_own_fines (test_cpms.Cpmstests.test_owner_can_view_own_fines) ... ok
+test_permit_approval_creates_120_day_permit (test_cpms.Cpmstests.test_permit_approval_creates_120_day_permit) ... ok
+test_rejected_permit_has_no_permit_record (test_cpms.Cpmstests.test_rejected_permit_has_no_permit_record) ... ok
+test_repeated_violation_review_is_rejected (test_cpms.Cpmstests.test_repeated_violation_review_is_rejected) ... ok
+test_student_cannot_generate_report (test_cpms.Cpmstests.test_student_cannot_generate_report) ... ok
+test_student_cannot_manage_users (test_cpms.Cpmstests.test_student_cannot_manage_users) ... ok
+test_two_vehicle_limit (test_cpms.Cpmstests.test_two_vehicle_limit) ... ok
+test_unknown_zone_denied_at_gate (test_cpms.Cpmstests.test_unknown_zone_denied_at_gate) ... ok
+test_valid_permit_allows_entry_and_updates_occupancy (test_cpms.Cpmstests.test_valid_permit_allows_entry_and_updates_occupancy) ... /usr/lib/python3.13/copy.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f05511a4910>
+  reductor = getattr(x, "__reduce_ex__", None)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/copy.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f0551186f10>
+  reductor = getattr(x, "__reduce_ex__", None)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/copy.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f055119b210>
+  reductor = getattr(x, "__reduce_ex__", None)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/copy.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f05511b3710>
+  reductor = getattr(x, "__reduce_ex__", None)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/copy.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f05511b3910>
+  reductor = getattr(x, "__reduce_ex__", None)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/copy.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f05511b3a10>
+  reductor = getattr(x, "__reduce_ex__", None)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/copy.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f05511b3b10>
+  reductor = getattr(x, "__reduce_ex__", None)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/copy.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f05511b3c10>
+  reductor = getattr(x, "__reduce_ex__", None)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/copy.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f05511b3d10>
+  reductor = getattr(x, "__reduce_ex__", None)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/copy.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f05511b3e10>
+  reductor = getattr(x, "__reduce_ex__", None)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/copy.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f05511b3f10>
+  reductor = getattr(x, "__reduce_ex__", None)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/copy.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f05513fd010>
+  reductor = getattr(x, "__reduce_ex__", None)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/copy.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f05513fd110>
+  reductor = getattr(x, "__reduce_ex__", None)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/copy.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f05513fd210>
+  reductor = getattr(x, "__reduce_ex__", None)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/copy.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f05513fd310>
+  reductor = getattr(x, "__reduce_ex__", None)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/copy.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f05513fd410>
+  reductor = getattr(x, "__reduce_ex__", None)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/copy.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f05513fd510>
+  reductor = getattr(x, "__reduce_ex__", None)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/copy.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f05513fd610>
+  reductor = getattr(x, "__reduce_ex__", None)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/copy.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f05513fd710>
+  reductor = getattr(x, "__reduce_ex__", None)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/copy.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f05513fd810>
+  reductor = getattr(x, "__reduce_ex__", None)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/copy.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f05513fd910>
+  reductor = getattr(x, "__reduce_ex__", None)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/copy.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f05513fda10>
+  reductor = getattr(x, "__reduce_ex__", None)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/copy.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f05513fdb10>
+  reductor = getattr(x, "__reduce_ex__", None)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/copy.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f05513fdc10>
+  reductor = getattr(x, "__reduce_ex__", None)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/copy.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f05513fdd10>
+  reductor = getattr(x, "__reduce_ex__", None)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/copy.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f05513fde10>
+  reductor = getattr(x, "__reduce_ex__", None)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/copy.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f05513fdf10>
+  reductor = getattr(x, "__reduce_ex__", None)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/copy.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f05513fe010>
+  reductor = getattr(x, "__reduce_ex__", None)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/copy.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f05513fe110>
+  reductor = getattr(x, "__reduce_ex__", None)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/copy.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f05513fe210>
+  reductor = getattr(x, "__reduce_ex__", None)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/copy.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f05513fe410>
+  reductor = getattr(x, "__reduce_ex__", None)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/copy.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f05513fe510>
+  reductor = getattr(x, "__reduce_ex__", None)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/copy.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f05513fe310>
+  reductor = getattr(x, "__reduce_ex__", None)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/copy.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f05513fe710>
+  reductor = getattr(x, "__reduce_ex__", None)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/copy.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f05513fe810>
+  reductor = getattr(x, "__reduce_ex__", None)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/copy.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f05513fea10>
+  reductor = getattr(x, "__reduce_ex__", None)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/copy.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f05513feb10>
+  reductor = getattr(x, "__reduce_ex__", None)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/copy.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f05513fed10>
+  reductor = getattr(x, "__reduce_ex__", None)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/copy.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f054f404610>
+  reductor = getattr(x, "__reduce_ex__", None)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/copy.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f054f404710>
+  reductor = getattr(x, "__reduce_ex__", None)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/copy.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f054f404310>
+  reductor = getattr(x, "__reduce_ex__", None)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/copy.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f054f404810>
+  reductor = getattr(x, "__reduce_ex__", None)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/copy.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f054f404910>
+  reductor = getattr(x, "__reduce_ex__", None)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/copy.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f054f404a10>
+  reductor = getattr(x, "__reduce_ex__", None)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/copy.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f054f404b10>
+  reductor = getattr(x, "__reduce_ex__", None)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/copy.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f054f404c10>
+  reductor = getattr(x, "__reduce_ex__", None)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/copy.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f054f404d10>
+  reductor = getattr(x, "__reduce_ex__", None)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/copy.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f05513fec10>
+  reductor = getattr(x, "__reduce_ex__", None)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/copy.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f054f404e10>
+  reductor = getattr(x, "__reduce_ex__", None)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/copy.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f054f404410>
+  reductor = getattr(x, "__reduce_ex__", None)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/copy.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f05511cde10>
+  reductor = getattr(x, "__reduce_ex__", None)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/copy.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f054f404f10>
+  reductor = getattr(x, "__reduce_ex__", None)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/copy.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f05511b3210>
+  reductor = getattr(x, "__reduce_ex__", None)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/copy.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f05513fe910>
+  reductor = getattr(x, "__reduce_ex__", None)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/copy.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f05513fe610>
+  reductor = getattr(x, "__reduce_ex__", None)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/copy.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f05513fee10>
+  reductor = getattr(x, "__reduce_ex__", None)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/copy.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f05513fef10>
+  reductor = getattr(x, "__reduce_ex__", None)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/copy.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f054f404010>
+  reductor = getattr(x, "__reduce_ex__", None)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/copy.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f054f404110>
+  reductor = getattr(x, "__reduce_ex__", None)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/copy.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f054f404210>
+  reductor = getattr(x, "__reduce_ex__", None)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/copy.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f054f404510>
+  reductor = getattr(x, "__reduce_ex__", None)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/copy.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f05511b3010>
+  reductor = getattr(x, "__reduce_ex__", None)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/copy.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f054f8ec010>
+  reductor = getattr(x, "__reduce_ex__", None)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/copy.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f05511cdd10>
+  reductor = getattr(x, "__reduce_ex__", None)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/copy.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f054f8ec210>
+  reductor = getattr(x, "__reduce_ex__", None)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/copy.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f054f8ec310>
+  reductor = getattr(x, "__reduce_ex__", None)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/copy.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f054f8ec410>
+  reductor = getattr(x, "__reduce_ex__", None)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/copy.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f054f8ec510>
+  reductor = getattr(x, "__reduce_ex__", None)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/copy.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f054f8ec110>
+  reductor = getattr(x, "__reduce_ex__", None)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/copy.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f054f8ec710>
+  reductor = getattr(x, "__reduce_ex__", None)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/copy.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f054f8ec810>
+  reductor = getattr(x, "__reduce_ex__", None)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/copy.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f054f8ec910>
+  reductor = getattr(x, "__reduce_ex__", None)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/copy.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f054f8eca10>
+  reductor = getattr(x, "__reduce_ex__", None)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/copy.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f054f8ecb10>
+  reductor = getattr(x, "__reduce_ex__", None)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/copy.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f054f8ec610>
+  reductor = getattr(x, "__reduce_ex__", None)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/copy.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f054f8ecc10>
+  reductor = getattr(x, "__reduce_ex__", None)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/copy.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f054f8ecd10>
+  reductor = getattr(x, "__reduce_ex__", None)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/copy.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f054f8ece10>
+  reductor = getattr(x, "__reduce_ex__", None)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/copy.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f054f8ecf10>
+  reductor = getattr(x, "__reduce_ex__", None)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/copy.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f054fa55010>
+  reductor = getattr(x, "__reduce_ex__", None)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/copy.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f054fa55110>
+  reductor = getattr(x, "__reduce_ex__", None)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/copy.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f054fa55210>
+  reductor = getattr(x, "__reduce_ex__", None)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/copy.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f054fa55310>
+  reductor = getattr(x, "__reduce_ex__", None)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/copy.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f054fa55510>
+  reductor = getattr(x, "__reduce_ex__", None)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/copy.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f054fa55410>
+  reductor = getattr(x, "__reduce_ex__", None)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/copy.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f054fa55810>
+  reductor = getattr(x, "__reduce_ex__", None)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/copy.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f054fa55610>
+  reductor = getattr(x, "__reduce_ex__", None)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/copy.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f054fa55710>
+  reductor = getattr(x, "__reduce_ex__", None)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/copy.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f054fa55910>
+  reductor = getattr(x, "__reduce_ex__", None)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/copy.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f054fa55a10>
+  reductor = getattr(x, "__reduce_ex__", None)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/copy.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f054fa55c10>
+  reductor = getattr(x, "__reduce_ex__", None)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/copy.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f054fa55d10>
+  reductor = getattr(x, "__reduce_ex__", None)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/copy.py:150: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f054fa55e10>
+  reductor = getattr(x, "__reduce_ex__", None)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_vehicle_registers_and_normalizes_plate (test_cpms.Cpmstests.test_vehicle_registers_and_normalizes_plate) ... ok
+test_visitor_duration_over_12_hours_rejected (test_cpms.Cpmstests.test_visitor_duration_over_12_hours_rejected) ... ok
+test_visitor_pass_staff_sponsored_and_single_use (test_cpms.Cpmstests.test_visitor_pass_staff_sponsored_and_single_use) ... ok
+
+----------------------------------------------------------------------
+Ran 29 tests in 0.264s
+
+OK

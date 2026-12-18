@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+cpms.db
+.pytest_cache/
+.coverage
